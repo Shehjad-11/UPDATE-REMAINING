@@ -1,8 +1,8 @@
-# 🚀 CollabForge - Where Innovation Meets Talent
+# 🐸 CollabFrog - Where Innovation Meets Talent
 
 <div align="center">
 
-![CollabForge Logo](https://img.shields.io/badge/CollabForge-Where%20Innovation%20Meets%20Talent-brightgreen?style=for-the-badge&logo=react)
+![CollabFrog Logo](https://img.shields.io/badge/CollabFrog-Where%20Innovation%20Meets%20Talent-brightgreen?style=for-the-badge&logo=react)
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.5.9-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
@@ -40,17 +40,56 @@
 
 ## 🎯 Overview
 
-**CollabForge** is a cutting-edge platform that revolutionizes project-based collaboration by ensuring fair compensation and transparent processes for both companies and developers/designers. Built with modern web technologies, it provides an intuitive, AI-powered matching system that connects the right talent with the right projects.
+**CollabFrog** is a cutting-edge platform that revolutionizes project-based collaboration by ensuring fair compensation and transparent processes for both companies and developers/designers. Built with modern web technologies, it provides an intuitive, AI-powered matching system that connects the right talent with the right projects.
 
 ### 🎪 Hackathon Project
 This project was developed for **SDG-8 (Decent Work and Economic Growth)** hackathon, focusing on creating fair and transparent work opportunities in the digital economy.
 
-### 🌟 Key Highlights
-- **Fair Compensation**: All shortlisted participants receive payment
-- **AI-Powered Matching**: Smart skill-to-project matching system
-- **Transparent Process**: Clear guidelines and open communication
-- **Modern UI/UX**: Professional design with smooth animations
-- **Role-Based Dashboards**: Separate interfaces for companies and developers
+### 🎯 Current Working Features
+
+#### ✅ Authentication System
+- **Role-based login**: Separate dashboards for companies and developers
+- **Demo accounts**: Pre-configured users for testing
+- **Automatic routing**: Users redirected to appropriate dashboard
+- **Session management**: Persistent login state
+
+#### ✅ Company Dashboard Features
+- **Project Statistics**: Active projects, applications, budget tracking
+- **Create Project Modal**: Full project creation workflow
+- **Find Developers Modal**: Browse and filter developer profiles  
+- **Project Management**: View and manage all company projects
+- **Developer Discovery**: Search developers by skills and experience
+- **Analytics Dashboard**: Project performance and success metrics
+
+#### ✅ Developer Dashboard Features  
+- **Application Tracking**: Monitor all submitted applications
+- **Project Discovery**: Browse available projects with filters
+- **Browse Projects Modal**: Quick access to project listings
+- **Skill Matching**: AI-powered compatibility scoring
+- **Profile Management**: Update skills, experience, and portfolio
+- **Earnings Tracking**: Monitor compensation and success rate
+
+#### ✅ AI-Powered Features
+- **Skill Matching Algorithm**: Real-time compatibility analysis
+- **Smart Recommendations**: Personalized project suggestions
+- **Compatibility Scoring**: Percentage-based match ratings
+- **Detailed Reasoning**: Explanation of match quality
+
+#### ✅ UI/UX Features
+- **Responsive Design**: Perfect on all device sizes
+- **Dark Theme**: Professional dark mode with gradients
+- **Smooth Animations**: Hover effects and transitions
+- **Glass Morphism**: Modern design with backdrop blur
+- **Back Navigation**: Consistent back buttons on all pages
+- **Side-by-side Layout**: Proper dashboard alignment
+
+#### ✅ Navigation & Routing
+- **Homepage**: Landing page with hero section and AI matcher
+- **Project Listings**: Comprehensive project browse page
+- **About Page**: Company information and mission
+- **Pricing Page**: Subscription plans and features
+- **How It Works**: Step-by-step platform guide
+- **User Profiles**: Individual user profile pages
 
 ---
 
@@ -125,8 +164,8 @@ Deployment:
 ### 1-Minute Setup
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/collabforge.git
-cd collabforge
+git clone https://github.com/your-username/collabfrog.git
+cd collabfrog
 
 # Install dependencies
 npm install
@@ -140,13 +179,13 @@ open http://localhost:9002
 
 ### Demo Credentials
 ```
-Company Account:
-Email: john@innovate.com
-Password: any
+🏢 Company Account (Sarah Wilson):
+Email: sarah@techcorp.com
+Password: company123
 
-Developer Account:
-Email: alice@example.com
-Password: any
+👨‍💻 Developer Account (Alice Johnson):
+Email: alice@example.com  
+Password: developer123
 ```
 
 ---
@@ -155,8 +194,8 @@ Password: any
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/your-username/collabforge.git
-cd collabforge
+git clone https://github.com/your-username/collabfrog.git
+cd collabfrog
 ```
 
 ### Step 2: Install Dependencies
@@ -193,47 +232,68 @@ npm start
 
 ## 🎮 Usage
 
-### For Companies
+### 🏢 For Companies (Demo: Sarah Wilson)
 
 1. **Sign Up/Login**
-   - Visit `/login` and use company credentials
+   - Visit `/login` and use Sarah's company credentials
+   - Email: `sarah@techcorp.com` | Password: `company123`
    - Access company dashboard at `/dashboard/company`
 
 2. **Post a Project**
-   - Click "Post New Project" button
-   - Fill in project details, requirements, and budget
-   - Set timeline and compensation structure
+   - Click "Post New Project" button in dashboard
+   - Fill in project details, tech stack, and requirements
+   - Set budget (Winner + Participation rewards)
+   - Define timeline and deliverables
 
-3. **Review Applications**
-   - Browse developer applications
-   - Use AI matching scores to evaluate fit
+3. **Find Developers**
+   - Use "Find Developers" feature to browse talent
+   - Filter by skills, experience, and availability
+   - View developer profiles and portfolios
+   - Send invitations to promising candidates
+
+4. **Manage Applications**
+   - Review incoming applications in real-time
+   - Use AI matching scores to evaluate compatibility
    - Shortlist candidates for submission phase
+   - Track project progress and communications
 
-4. **Evaluate Submissions**
-   - Review submitted work from shortlisted developers
-   - Provide feedback and select winner
-   - Process payments automatically
-
-### For Developers
+### 👨‍💻 For Developers (Demo: Alice Johnson)
 
 1. **Create Profile**
-   - Sign up at `/register` as developer
-   - Complete profile with skills and portfolio
+   - Visit `/login` and use Alice's developer credentials  
+   - Email: `alice@example.com` | Password: `developer123`
+   - Access developer dashboard at `/dashboard/developer`
 
 2. **Discover Projects**
-   - Browse projects at `/projects`
-   - Use AI skill matcher on homepage
-   - Filter by skills, budget, and timeline
+   - Browse available projects at `/projects`
+   - Use AI skill matcher on homepage for compatibility
+   - Filter by skills, budget range, and project type
+   - View detailed project requirements
 
 3. **Apply to Projects**
-   - Submit compelling proposals
-   - Highlight relevant experience
-   - Track application status
+   - Submit compelling project proposals
+   - Highlight relevant experience and portfolio
+   - Track application status in dashboard
+   - Receive notifications for updates
 
-4. **Submit Work**
-   - If shortlisted, access project requirements
-   - Submit high-quality work within deadline
-   - Receive guaranteed compensation
+4. **Browse Opportunities**
+   - Use "Browse Projects" modal for quick access
+   - See real-time project statistics
+   - Get personalized project recommendations
+   - Apply directly from browse interface
+
+### 🤖 AI Skill Matching (Homepage Feature)
+
+1. **Access AI Matcher**
+   - Visit homepage and scroll to "AI Skill Matcher" section
+   - Enter your skills in the developer skills field
+   - Paste project requirements in the project field
+
+2. **Get Compatibility Score**
+   - Click "Analyze Match" button
+   - Receive instant compatibility percentage
+   - Read detailed reasoning for the match
+   - Use insights to improve your profile
 
 ---
 
@@ -377,33 +437,49 @@ export async function matchSkills(input: MatchSkillsInput) {
 ## 📊 Project Structure
 
 ```
-collabforge/
+collabfrog/
 ├── 📁 public/                 # Static assets
 │   ├── favicon.ico
 │   └── robots.txt
 ├── 📁 src/
 │   ├── 📁 app/               # Next.js App Router
 │   │   ├── 📁 dashboard/     # Dashboard pages
+│   │   │   ├── 📁 company/   # Company dashboard
+│   │   │   ├── 📁 developer/ # Developer dashboard
+│   │   │   └── layout.tsx    # Dashboard layout
 │   │   ├── 📁 projects/      # Project pages
+│   │   ├── 📁 login/         # Authentication
+│   │   ├── 📁 register/      # User registration
+│   │   ├── 📁 about/         # About page
+│   │   ├── 📁 pricing/       # Pricing page
+│   │   ├── 📁 how-it-works/  # Guide page
 │   │   ├── globals.css       # Global styles
 │   │   ├── layout.tsx        # Root layout
 │   │   └── page.tsx          # Homepage
 │   ├── 📁 components/        # Reusable components
-│   │   ├── 📁 ui/           # UI components
+│   │   ├── 📁 ui/           # Shadcn/ui components
 │   │   ├── 📁 layout/       # Layout components
-│   │   └── 📁 auth/         # Auth components
+│   │   ├── 📁 auth/         # Auth components
+│   │   └── 📁 modals/       # Modal components
+│   │       ├── create-project-modal.tsx
+│   │       ├── find-developers-modal.tsx
+│   │       └── browse-projects-modal.tsx
 │   ├── 📁 lib/              # Utilities
-│   │   ├── auth.ts          # Authentication
+│   │   ├── auth.ts          # Authentication logic
 │   │   ├── data.ts          # Mock data
+│   │   ├── database.ts      # In-memory database
 │   │   ├── types.ts         # TypeScript types
 │   │   └── utils.ts         # Helper functions
 │   └── 📁 ai/               # AI integration
 │       ├── genkit.ts        # AI configuration
+│       ├── dev.ts           # Development setup
 │       └── 📁 flows/        # AI workflows
+│           └── ai-skill-matching.ts
 ├── 📄 package.json          # Dependencies
 ├── 📄 tailwind.config.ts    # Tailwind configuration
 ├── 📄 next.config.ts        # Next.js configuration
 ├── 📄 vercel.json          # Deployment configuration
+├── 📄 components.json      # Shadcn/ui configuration
 └── 📄 README.md            # This file
 ```
 
@@ -455,25 +531,51 @@ module.exports = {
 
 ### Vercel Deployment (Recommended)
 
-1. **Connect Repository**
+1. **Prepare Repository**
    ```bash
-   # Push to GitHub
+   # Ensure all changes are committed
    git add .
-   git commit -m "Initial commit"
+   git commit -m "Ready for deployment"
    git push origin main
    ```
 
 2. **Deploy to Vercel**
-   - Visit [vercel.com](https://vercel.com)
-   - Import your GitHub repository
-   - Configure build settings (auto-detected)
-   - Deploy with one click
+   - Visit [vercel.com](https://vercel.com) and sign up/login
+   - Click "New Project" and import your GitHub repository
+   - Vercel will auto-detect Next.js configuration
+   - Click "Deploy" - build will complete in ~2 minutes
 
-3. **Environment Variables**
-   ```
-   NEXT_PUBLIC_APP_URL=https://your-domain.vercel.app
-   GOOGLE_AI_API_KEY=your_api_key
-   ```
+3. **Verify Deployment**
+   - Check build logs for any errors (should be clean)
+   - Test all features: login, dashboards, modals
+   - Verify responsive design on different devices
+
+### Build Verification
+```bash
+# Test local production build
+npm run build
+npm run start
+
+# Check for any errors
+npm run typecheck
+```
+
+### Environment Variables (Optional)
+```
+NEXT_PUBLIC_APP_URL=https://your-domain.vercel.app
+GOOGLE_AI_API_KEY=your_api_key (for enhanced AI features)
+```
+
+### Post-Deployment Checklist
+- [ ] Homepage loads correctly
+- [ ] Login system works with demo credentials
+- [ ] Company dashboard displays properly
+- [ ] Developer dashboard functions correctly
+- [ ] All modals open and close properly
+- [ ] AI skill matcher works on homepage
+- [ ] Back buttons navigate correctly
+- [ ] Responsive design works on mobile
+- [ ] All pages load without errors
 
 ### Manual Deployment
 ```bash
@@ -569,7 +671,7 @@ We welcome contributions! Please follow these steps:
 ### Development Setup
 ```bash
 # Fork the repository
-git clone https://github.com/your-username/collabforge.git
+git clone https://github.com/your-username/collabfrog.git
 
 # Create feature branch
 git checkout -b feature/amazing-feature
@@ -610,7 +712,7 @@ npm run typecheck
 - **Documentation**: Check this README and inline comments
 - **Issues**: Create GitHub issues for bugs or feature requests
 - **Discussions**: Use GitHub Discussions for questions
-- **Email**: contact@collabforge.com
+- **Email**: contact@collabfrog.com
 
 ### Common Issues
 1. **Build Errors**: Check Node.js version (18+)
@@ -627,7 +729,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ```
 MIT License
 
-Copyright (c) 2024 CollabForge
+Copyright (c) 2024 CollabFrog
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -676,7 +778,7 @@ copies or substantial portions of the Software.
 
 **Built with ❤️ for the developer community**
 
-[🌐 Live Demo](https://your-domain.vercel.app) • [📧 Contact](mailto:contact@collabforge.com) • [🐦 Twitter](https://twitter.com/collabforge)
+[🌐 Live Demo](https://your-domain.vercel.app) • [📧 Contact](mailto:contact@collabfrog.com) • [🐦 Twitter](https://twitter.com/collabfrog)
 
 **⭐ Star this repository if you found it helpful!**
 
